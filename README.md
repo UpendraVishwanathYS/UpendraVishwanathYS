@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @UpendraVishwanathYS
-- 👀 I’m interested in Applied Mathematics, Digital Signal Processing, Classical & Modern Computer Vision, Speech and Language Processing. 
+- 👀 I’m interested in Signal Processing, Applied Machine Learning, Classical & Modern Computer Vision, Speech and Language Processing. 
 - 🌱 I’m exploring Deep Learning and Information Theory.
 - Website: https://upendravishwanathys.github.io
 <!---

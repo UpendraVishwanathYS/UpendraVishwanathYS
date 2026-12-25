@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @UpendraVishwanathYS
 - 👀 I’m interested in Signal Processing, Applied Machine Learning, Classical & Modern Computer Vision, Speech and Language Processing. 
-- 🌱 I’m exploring Deep Learning and Information Theory.
+- 🌱 I’m exploring Physical AI 🤖
 - Website: https://upendravishwanathys.github.io
 <!---
 UpendraVishwanathYS/UpendraVishwanathYS is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
